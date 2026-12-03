@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 # Licensing for files that cannot carry a comment header: generated
@@ -17,7 +17,7 @@ path = [
   "fuzz/corpus/*",
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>"
+SPDX-FileCopyrightText = "2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 SPDX-License-Identifier = "Apache-2.0 OR MIT"
 
 # The Developer Certificate of Origin text is the Linux Foundation's,
