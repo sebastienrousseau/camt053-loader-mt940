@@ -1,4 +1,4 @@
-<!-- SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com> -->
+<!-- SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> -->
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 
 # Contributor Covenant Code of Conduct
@@ -64,7 +64,7 @@ appointed representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
 reported to the maintainers responsible for enforcement at
-[sebastian.rousseau@gmail.com](mailto:sebastian.rousseau@gmail.com).
+[GitHub private reporting](https://github.com/sebastienrousseau/camt053-loader-mt940/security/advisories/new).
 
 All complaints will be reviewed and investigated promptly and fairly.
 
