@@ -25,6 +25,11 @@ together at one version, core first.
   ceilings, and a new check fails if either file goes missing.
 - The copy also catches up with the canonical one: the release-workflow
   check accepts a published GitHub release as well as a tag push.
+- Dependency updates folded from Dependabot (#36, #40): ruff 0.17.6,
+  hypothesis 6.170.29, packaging 26.4 and complexipy 9.0.0. complexipy
+  9 scores cognitive complexity differently, so `compare()` in
+  `scripts/check_complexity.py` is split in two to stay within the
+  ceiling.
 
 ### Security
 
