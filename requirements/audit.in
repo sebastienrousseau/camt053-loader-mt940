@@ -4,3 +4,7 @@
 # resolved, hash-pinned runtime and test tree in requirements/test.txt).
 # Regenerate with: make pip-compile
 pip-audit
+# filelock (via pip-audit's cachecontrol) < 4.3.0: GHSA-jcf5-mpj4-xfg8 and
+# 29 other advisories published 2026-12-04, all fixed in 4.3.0, which
+# needs Python 3.11.
+filelock>=4.3.0

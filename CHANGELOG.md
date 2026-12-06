@@ -26,6 +26,13 @@ together at one version, core first.
 - The copy also catches up with the canonical one: the release-workflow
   check accepts a published GitHub release as well as a tag push.
 
+### Security
+
+- `requirements/audit.in` floors `filelock >= 4.3.0` and
+  `requirements/audit.txt` locks 4.3.3 (it pinned 4.2.4), so none of the
+  30 filelock advisories published on 2026-12-04 (GHSA-jcf5-mpj4-xfg8
+  and 29 others, all fixed in 4.3.0) can resolve. Only filelock moved.
+
 ## [0.0.26] - 2026-11-09
 
 The camt053 suite's 0.0.26 release, core first. Parsing is unchanged.
