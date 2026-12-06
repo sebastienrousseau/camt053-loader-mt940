@@ -29,9 +29,11 @@ its keep.
 - `tests/test_loader.py` — the parse itself, valid and malformed.
 - `tests/test_stress.py` — large payloads, marked `perf` and excluded from
   the default run. Select with `pytest -m perf --no-cov`.
-- `tests/test_suite_conformance.py` — shared across all 32 repositories in
-  the suite. **Do not edit it here.** It is generated from one canonical copy,
-  and a local edit fails `test_this_file_is_the_canonical_copy` by design;
+- `tests/test_suite_conformance.py` and
+  `tests/test_suite_conformance_tooling.py`: shared across every repository
+  in the suite. **Do not edit them here.** They are generated from one
+  canonical set, and a local edit fails that file's
+  `test_this_file_is_the_canonical_copy` by design;
   the point is that no repository can quietly weaken a shared gate.
 
 ## Benchmarks
